@@ -1,0 +1,4 @@
+{
+ "name":"Project Meridian","buyer":"Summit Ridge","sector":"Industrials","ev":480,"debt":210,"sub":40,"subRate":11,"amort":3,"sweep":75,"tx":2,"maxLev":5,"minCover":1.8,"spread":300,"e":59,"oldE":59,"r":7.17,"oldR":15.17,"x":10,"h":20,"fee":1.25,"id":99,"date":"2023-08-17","asof":"2026-12-17","block":"Return hurdle","source":"Fictional underwriting assumptions and a historical NY Fed SOFR fixing","growth":5,"conversion":65,
+ "note":"The sponsor declined because the projected IRR missed its 20% hurdle. The price gap was $25 million. Reopen if the senior loan can be priced below 7.50%."
+}

@@ -1,0 +1,14 @@
+[
+  ["B01","The sponsor's underwriting produced 1.4x MOIC against a 2.0x target. Try again if the entry cheque drops below $80M.","Return hurdle",1,"",2],
+  ["B02","Our equity committee requires 18% and this business only delivered 14%. The firm remains in market.","Return hurdle",1,"",0],
+  ["B03","The founder asked for $120M while our ceiling was $93M. We cannot meet those economics.","Valuation",1,"",0],
+  ["B04","The seller rejected the term sheet over a valuation gap of $8M. Restart if a vendor note is accepted.","Valuation",1,"$8M",2],
+  ["B05","At signing the banks pulled out. Call us again after a full term sheet lands.","Financing",1,"",2],
+  ["B06","A shortfall in committed senior facilities led the sponsor to walk.","Financing",1,"",0],
+  ["B07","The board will not proceed without foreign investment clearance. Reopen once the ministry signs off.","Regulatory",1,"",2],
+  ["B08","The principal wants another year at the helm before handing over control. Resume after the transition.","Management",1,"",2],
+  ["B09","Churn accelerated to 35%. The buyer cited that deterioration as the sole reason to pass.","Commercial",2,"",0],
+  ["B10","The sale stopped after the main distributor terminated exclusivity.","Commercial",1,"",0],
+  ["B11","The buyer increased the bid by $4M. Everyone is awaiting the next call.","Unknown",0,"",0],
+  ["B12","Debt was approved, but talks failed because buyer and seller were $9M apart. The seller will reconsider if the valuation improves.","Valuation",1,"$9M",2]
+]

@@ -1,0 +1,270 @@
+{
+  "utc": "2026-12-21T10:38:22.372865+00:00",
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "total": 12,
+  "all_fields_correct": 3,
+  "methods": {
+    "Rules only": 12
+  },
+  "metrics": {
+    "blocker": {
+      "correct": 3,
+      "positive_correct": 3,
+      "positive_total": 12,
+      "false_positives": 0
+    },
+    "evidence": {
+      "correct": 3,
+      "positive_correct": 2,
+      "positive_total": 11,
+      "false_positives": 0
+    },
+    "price_gap": {
+      "correct": 12,
+      "positive_correct": 2,
+      "positive_total": 2,
+      "false_positives": 0
+    },
+    "reopen": {
+      "correct": 10,
+      "positive_correct": 4,
+      "positive_total": 6,
+      "false_positives": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "B01",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Return hurdle",
+        "evidence": "The sponsor's underwriting produced 1.4x MOIC against a 2.0x target.",
+        "price_gap": "",
+        "reopen": "Try again if the entry cheque drops below $80M."
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence",
+        "reopen"
+      ]
+    },
+    {
+      "id": "B02",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Return hurdle",
+        "evidence": "Our equity committee requires 18% and this business only delivered 14%.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B03",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "The founder asked for $120M while our ceiling was $93M.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B04",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "The seller rejected the term sheet over a valuation gap of $8M.",
+        "price_gap": "$8M",
+        "reopen": "Restart if a vendor note is accepted."
+      },
+      "actual": {
+        "blocker": "Valuation",
+        "evidence": "The seller rejected the term sheet over a valuation gap of $8M.",
+        "price_gap": "$8M",
+        "reopen": "Restart if a vendor note is accepted."
+      },
+      "errors": []
+    },
+    {
+      "id": "B05",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Financing",
+        "evidence": "At signing the banks pulled out.",
+        "price_gap": "",
+        "reopen": "Call us again after a full term sheet lands."
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence",
+        "reopen"
+      ]
+    },
+    {
+      "id": "B06",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Financing",
+        "evidence": "A shortfall in committed senior facilities led the sponsor to walk.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B07",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Regulatory",
+        "evidence": "The board will not proceed without foreign investment clearance.",
+        "price_gap": "",
+        "reopen": "Reopen once the ministry signs off."
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": "Reopen once the ministry signs off."
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B08",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Management",
+        "evidence": "The principal wants another year at the helm before handing over control.",
+        "price_gap": "",
+        "reopen": "Resume after the transition."
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": "Resume after the transition."
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B09",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Commercial",
+        "evidence": "The buyer cited that deterioration as the sole reason to pass.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B10",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Commercial",
+        "evidence": "The sale stopped after the main distributor terminated exclusivity.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "B11",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "B12",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "Debt was approved, but talks failed because buyer and seller were $9M apart.",
+        "price_gap": "$9M",
+        "reopen": "The seller will reconsider if the valuation improves."
+      },
+      "actual": {
+        "blocker": "Valuation",
+        "evidence": "Debt was approved, but talks failed because buyer and seller were $9M apart.",
+        "price_gap": "$9M",
+        "reopen": "The seller will reconsider if the valuation improves."
+      },
+      "errors": []
+    }
+  ]
+}

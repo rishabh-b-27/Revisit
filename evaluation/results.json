@@ -1,0 +1,354 @@
+{
+  "utc": "2026-12-21T10:37:55.107646+00:00",
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "total": 18,
+  "all_fields_correct": 14,
+  "methods": {
+    "Rules only": 5,
+    "Apple Foundation Models + rules": 13
+  },
+  "metrics": {
+    "blocker": {
+      "correct": 17,
+      "positive_correct": 17,
+      "positive_total": 18,
+      "false_positives": 0
+    },
+    "evidence": {
+      "correct": 15,
+      "positive_correct": 14,
+      "positive_total": 16,
+      "false_positives": 1
+    },
+    "price_gap": {
+      "correct": 18,
+      "positive_correct": 3,
+      "positive_total": 3,
+      "false_positives": 0
+    },
+    "reopen": {
+      "correct": 16,
+      "positive_correct": 7,
+      "positive_total": 9,
+      "false_positives": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Return hurdle",
+        "evidence": "The investment committee declined because IRR fell below its 20% hurdle.",
+        "price_gap": "",
+        "reopen": "Revisit when projected IRR clears 20%."
+      },
+      "actual": {
+        "blocker": "Return hurdle",
+        "evidence": "The investment committee declined because IRR fell below its 20% hurdle.",
+        "price_gap": "",
+        "reopen": "Revisit when projected IRR clears 20%."
+      },
+      "errors": []
+    },
+    {
+      "id": "A02",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Return hurdle",
+        "evidence": "The revised bid implied an equity return below the fund minimum.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Return hurdle",
+        "evidence": "The revised bid implied an equity return below the fund minimum.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "A03",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "The price gap was $35M.",
+        "price_gap": "$35M",
+        "reopen": "Restart if the founder accepts a lower price."
+      },
+      "actual": {
+        "blocker": "Valuation",
+        "evidence": "The seller held firm at $430M.",
+        "price_gap": "$35M",
+        "reopen": ""
+      },
+      "errors": [
+        "evidence",
+        "reopen"
+      ]
+    },
+    {
+      "id": "A04",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "The buyer and seller remained $12.5 million apart.",
+        "price_gap": "$12.5 million",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Valuation",
+        "evidence": "The buyer and seller remained $12.5 million apart.",
+        "price_gap": "$12.5 million",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "A05",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "Talks failed over the purchase price.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Valuation",
+        "evidence": "The buyer offered $95M for a business listed at $110M.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "A06",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Financing",
+        "evidence": "The lead bank withdrew its debt commitment.",
+        "price_gap": "",
+        "reopen": "Reopen once a replacement lender signs."
+      },
+      "actual": {
+        "blocker": "Financing",
+        "evidence": "The lead bank withdrew its debt commitment.",
+        "price_gap": "",
+        "reopen": "Reopen once a replacement lender signs."
+      },
+      "errors": []
+    },
+    {
+      "id": "A07",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Financing",
+        "evidence": "Lenders would only commit 3x leverage, leaving a $40M financing gap.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Financing",
+        "evidence": "Lenders would only commit 3x leverage, leaving a $40M financing gap.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "A08",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Financing",
+        "evidence": "Borrowing costs were too high to fund the acquisition.",
+        "price_gap": "",
+        "reopen": "The sponsor will reconsider at a 7% senior coupon."
+      },
+      "actual": {
+        "blocker": "Financing",
+        "evidence": "Borrowing costs were too high to fund the acquisition.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "reopen"
+      ]
+    },
+    {
+      "id": "A09",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Regulatory",
+        "evidence": "The competition authority blocked the purchase.",
+        "price_gap": "",
+        "reopen": "Resume talks if the divestiture package wins approval."
+      },
+      "actual": {
+        "blocker": "Regulatory",
+        "evidence": "The competition authority blocked the purchase.",
+        "price_gap": "",
+        "reopen": "Resume talks if the divestiture package wins approval."
+      },
+      "errors": []
+    },
+    {
+      "id": "A10",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Regulatory",
+        "evidence": "The buyer lost its operating permit.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Regulatory",
+        "evidence": "The buyer lost its operating permit.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "A11",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Management",
+        "evidence": "The founder refused to sell until a successor was appointed.",
+        "price_gap": "",
+        "reopen": "The founder refused to sell until a successor was appointed."
+      },
+      "actual": {
+        "blocker": "Management",
+        "evidence": "The founder refused to sell until a successor was appointed.",
+        "price_gap": "",
+        "reopen": "The founder refused to sell until a successor was appointed."
+      },
+      "errors": []
+    },
+    {
+      "id": "A12",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Management",
+        "evidence": "The CEO refused to stay through the transition.",
+        "price_gap": "",
+        "reopen": "The board will return once a replacement is hired."
+      },
+      "actual": {
+        "blocker": "Management",
+        "evidence": "The CEO refused to stay through the transition.",
+        "price_gap": "",
+        "reopen": "The board will return once a replacement is hired."
+      },
+      "errors": []
+    },
+    {
+      "id": "A13",
+      "method": "Rules only",
+      "expected": {
+        "blocker": "Commercial",
+        "evidence": "The top customer cancelled its contract.",
+        "price_gap": "",
+        "reopen": "Revisit after two new accounts sign."
+      },
+      "actual": {
+        "blocker": "Commercial",
+        "evidence": "The top customer cancelled its contract.",
+        "price_gap": "",
+        "reopen": "Revisit after two new accounts sign."
+      },
+      "errors": []
+    },
+    {
+      "id": "A14",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Commercial",
+        "evidence": "The buyer flagged a decline in recurring revenue as its reason for walking away.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Commercial",
+        "evidence": "The buyer flagged a decline in recurring revenue as its reason for walking away.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "A15",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Valuation",
+        "evidence": "Talks stopped over a $6M valuation gap.",
+        "price_gap": "$6M",
+        "reopen": "Resume if an earnout bridges the difference."
+      },
+      "actual": {
+        "blocker": "Valuation",
+        "evidence": "Talks stopped over a $6M valuation gap.",
+        "price_gap": "$6M",
+        "reopen": "Resume if an earnout bridges the difference."
+      },
+      "errors": []
+    },
+    {
+      "id": "A16",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    },
+    {
+      "id": "A17",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Unknown",
+        "evidence": "",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Commercial",
+        "evidence": "The seller shared a refreshed model and a $5M capex plan.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": [
+        "blocker",
+        "evidence"
+      ]
+    },
+    {
+      "id": "A18",
+      "method": "Apple Foundation Models + rules",
+      "expected": {
+        "blocker": "Commercial",
+        "evidence": "The sponsor walked because the target missed its largest customer renewal.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "actual": {
+        "blocker": "Commercial",
+        "evidence": "The sponsor walked because the target missed its largest customer renewal.",
+        "price_gap": "",
+        "reopen": ""
+      },
+      "errors": []
+    }
+  ]
+}

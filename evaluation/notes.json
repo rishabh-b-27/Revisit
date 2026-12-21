@@ -1,0 +1,20 @@
+[
+  ["A01","The investment committee declined because IRR fell below its 20% hurdle. Revisit when projected IRR clears 20%.","Return hurdle",1,"",2],
+  ["A02","The revised bid implied an equity return below the fund minimum.","Return hurdle",1,"",0],
+  ["A03","The seller held firm at $430M. The price gap was $35M. Restart if the founder accepts a lower price.","Valuation",2,"$35M",3],
+  ["A04","Both sides agreed on management retention. The buyer and seller remained $12.5 million apart.","Valuation",2,"$12.5 million",0],
+  ["A05","The buyer offered $95M for a business listed at $110M. Talks failed over the purchase price.","Valuation",2,"",0],
+  ["A06","The lead bank withdrew its debt commitment. Reopen once a replacement lender signs.","Financing",1,"",2],
+  ["A07","Lenders would only commit 3x leverage, leaving a $40M financing gap.","Financing",1,"",0],
+  ["A08","Operating cash flow looked stable. Borrowing costs were too high to fund the acquisition. The sponsor will reconsider at a 7% senior coupon.","Financing",2,"",3],
+  ["A09","The competition authority blocked the purchase. Resume talks if the divestiture package wins approval.","Regulatory",1,"",2],
+  ["A10","The buyer lost its operating permit.","Regulatory",1,"",0],
+  ["A11","The founder refused to sell until a successor was appointed.","Management",1,"",1],
+  ["A12","The CEO refused to stay through the transition. The board will return once a replacement is hired.","Management",1,"",2],
+  ["A13","The top customer cancelled its contract. Revisit after two new accounts sign.","Commercial",1,"",2],
+  ["A14","The buyer flagged a decline in recurring revenue as its reason for walking away.","Commercial",1,"",0],
+  ["A15","Financing was already committed. Talks stopped over a $6M valuation gap. Resume if an earnout bridges the difference.","Valuation",2,"$6M",3],
+  ["A16","Both parties agreed to postpone the meeting.","Unknown",0,"",0],
+  ["A17","The seller shared a refreshed model and a $5M capex plan.","Unknown",0,"",0],
+  ["A18","Credit approval came through on Monday. The sponsor walked because the target missed its largest customer renewal.","Commercial",2,"",0]
+]

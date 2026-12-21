@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Rishabh Bhardwaj"><title>Revisit · My workspace</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="signed">
+<header><div class="wrap nav"><strong class="logo"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#09785b" stroke-width="4"><path d="M4 17A14 14 0 1 1 12 31M11 17a7 7 0 1 1 6 8M2 25 18 17"/></svg>Revisit</strong><span class="tag">Built by <a href="https://github.com/rishabh-b-27" rel="author">Rishabh Bhardwaj</a></span><a class="accountLink" href="/">View demo</a><a hidden id="logout" href="/signout-with-chatgpt?return_to=%2F" target="_top">Sign out</a></div></header>
+<main class="wrap">
+<div class="ticker" id="live" role="status">Checking NY Fed SOFR…</div>
+<div class="headline"><div><small>PERSONAL WATCHLIST</small><h1>My workspace</h1></div></div>
+<section id="gatePanel" class="panel"><h2>Track your own scenarios</h2>
+<p>Save fictional deals and see which clear their return hurdle as SOFR changes. Sign in with ChatGPT to open your workspace. No invitation needed.</p>
+<a class="cta" href="/signin-with-chatgpt?return_to=%2Fworkspace" target="_top">Sign in or get started →</a></section>
+<div id="desk" hidden>
+<p>For fictional return-hurdle cases only. Keep confidential information out of this prototype. New crossings compare the last two published fixings.</p>
+<div class="toolbar"><h2>Saved deals</h2><button class="primary" id="new">+ Add deal</button></div>
+<div id="list"></div>
+<form id="edit" class="panel" hidden>
+<h2 id="formTitle">Add deal</h2>
+<p>Start with Meridian or replace its assumptions. Amounts are in USD millions. EBITDA stays fixed between the original and updated financing scenarios.</p>
+<div id="fields"></div><p id="preview"></p>
+<div class="actions"><button class="primary" type="submit">Save deal</button><button type="button" id="cancel">Cancel</button><button type="button" id="remove">Delete</button></div>
+</form>
+<p id="message" role="status"></p><section class="results" id="report" hidden></section>
+</div></main>
+<script src="cases.js"></script><script src="model.js"></script><script src="screen.js"></script><script src="workspace.js"></script><script src="live.js"></script></body></html>

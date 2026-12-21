@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Rishabh Bhardwaj"><title>Revisit · Project Meridian</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="signed">
+<header><div class="wrap nav"><strong class="logo"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#09785b" stroke-width="4"><path d="M4 17A14 14 0 1 1 12 31M11 17a7 7 0 1 1 6 8M2 25 18 17"/></svg>Revisit</strong><span class="tag">Built by <a href="https://github.com/rishabh-b-27" rel="author">Rishabh Bhardwaj</a></span><a class="accountLink" href="/workspace">My workspace</a><a id="excel" download>Download Excel</a></div></header>
+<main class="wrap">
+<div class="ticker" id="live" role="status">Checking NY Fed SOFR…</div><div class="headline"><div><small>BUYOUT SCREEN &nbsp; / &nbsp; INDUSTRIALS &nbsp; / &nbsp; FICTIONAL CASE</small><h1>Project Meridian</h1></div><p>Summit Ridge &nbsp; · &nbsp; $480M purchase &nbsp; · &nbsp; Five-year hold</p></div>
+<section class="case">
+<div class="left">
+<div id="status" aria-live="polite"></div>
+<h2 id="decision"></h2>
+<p id="explain"></p>
+<div class="buttons" aria-label="Senior borrowing rate">
+<button data-case="0">15.17%<small>Stress</small></button>
+<button data-case="1">11.17%<small>Midpoint</small></button>
+<button data-case="2">7.17%<small>SOFR + 300 bp</small></button>
+</div>
+</div>
+<div id="plot"></div>
+</section>
+<div id="source">Choose a senior rate to reprice the deal. The low case uses <a href="https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-12-17&amp;endDate=2026-12-17">NY Fed SOFR of 4.17% on 17 Dec 2026</a>. The other two cases add hypothetical shocks of 400 and 800 bp.</div>
+<section class="results">
+<div class="tabs" aria-label="Model views"><button>Overview</button><button>Debt model</button><button>Sensitivities</button><button>Deal note</button></div>
+<div id="content"></div>
+</section>
+<footer>Revisit · Fictional screening exercise. Confirm financing and operating assumptions independently.</footer>
+</main>
+<script src="cases.js"></script>
+<script src="model.js"></script>
+<script src="demo.js"></script>
+<script src="screen.js"></script><script src="live.js"></script></body></html>

@@ -1,0 +1,17 @@
+*
+!requirements.txt
+!server.py
+!settings.py
+!railway_start.py
+!index.html
+!app.js
+!account.js
+!style.css
+!sample.json
+!vault/
+!vault/**/*.py
+**/__pycache__/
+
+!*.js
+!demo/
+!demo/*

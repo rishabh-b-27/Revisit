@@ -1,0 +1,9 @@
+{
+  "reason": "The sponsor declined because the projected IRR missed its 20% hurdle.",
+  "evidence": "The sponsor declined because the projected IRR missed its 20% hurdle.",
+  "question": "What operating evidence addresses the original concern?",
+  "blocker": "Commercial",
+  "price_gap": "$25 million",
+  "reopen": "",
+  "method": "Apple Foundation Models + rules"
+}

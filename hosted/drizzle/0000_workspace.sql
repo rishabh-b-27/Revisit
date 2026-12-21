@@ -1,0 +1,5 @@
+CREATE TABLE workspaces (
+ owner TEXT PRIMARY KEY NOT NULL,
+ revision INTEGER NOT NULL DEFAULT 0,
+ deals TEXT NOT NULL DEFAULT '[]'
+);
