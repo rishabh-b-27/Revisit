@@ -71,6 +71,11 @@ class LabTests(TestCase):
         with self.assertRaises(ValueError):
             d.trace_pr(-1)
 
+    @patch("lab.diagnostics.github")
+    def test_failure_before_jobs_start(self, api):
+        api.side_effect = [{"jobs": []}, {"html_url": "run", "conclusion": "failure"}]
+        self.assertIn("YAML", d.failed_steps(42)[0]["hint"])
+
     @patch("lab.diagnostics.subprocess.run")
     def test_docker(self, run):
         run.side_effect = [

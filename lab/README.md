@@ -20,7 +20,7 @@ Run these from the repository root with Python 3.13 and Node 24. The MCP depende
     python -m unittest lab.checks
     python -m lab.server
 
-The last command waits for a client on standard input. For a client that supports MCP over stdio, use this example with your own absolute paths. Launch it from the repository root or set its working directory.
+The last command waits for a client on standard input. If you use Codex CLI, run `python -m lab.agent` instead to open a session with Revisit attached. It leaves global settings unchanged. For a client that supports MCP over stdio, use this example with your own absolute paths. Launch it from the repository root or set its working directory.
 
     {
       "mcpServers": {

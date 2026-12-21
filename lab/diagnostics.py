@@ -100,6 +100,17 @@ def trace_pr(pr: int) -> dict:
 def failed_steps(run_id: int) -> list:
     """Return failed jobs, step names and job IDs for a workflow run."""
     jobs = github(f"/actions/runs/{number(run_id)}/jobs", per_page=100)["jobs"]
+    if not jobs:
+        run = github(f"/actions/runs/{run_id}")
+        return [
+            dict(
+                url=run["html_url"],
+                result=run.get("conclusion") or run["status"],
+                hint="No jobs started. Check the workflow YAML and run annotations."
+                if run.get("conclusion") in BAD
+                else "No jobs yet. Check the run status.",
+            )
+        ]
     return [
         dict(
             job_id=j["id"],
