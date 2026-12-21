@@ -80,3 +80,12 @@ button[aria-pressed=true]{color:#077758;background:#e7f6ee}
 #detail .foot .actions{flex-wrap:wrap}.finding b{display:block}.finding span{display:block;font-size:13px;margin:9px 0;color:#38504a}#detail .tabs{overflow:auto}
 @media(max-width:900px){.metricstrip{grid-template-columns:1fr 1fr}.sources{gap:8px}.foot{flex-wrap:wrap}}
 @media(max-width:540px){.sources{grid-template-columns:1fr}.foot .actions{flex-wrap:wrap}.table{max-width:100%}#detail .tabs{gap:12px}}
+
+.archive{background:#fff;border:1px solid #dbe5df;border-radius:12px;margin:15px 0;padding:14px 18px;font-size:14px;overflow-wrap:anywhere}
+.archive form,.archive label{display:flex;align-items:center;gap:14px}
+.archive label{font-weight:600;flex:1}
+.archive input{flex:1;min-width:0;padding:10px 12px;border-radius:7px;border:1px solid #c7d7ce;background:#f9fbfa;font:inherit;font-weight:400;width:100%}
+.archive summary{color:#096949;cursor:pointer;padding:5px 0}
+.archive p{line-height:1.6}
+.archive div:not(:empty){margin-top:12px}
+@media(max-width:670px){.archive form,.archive label{align-items:stretch;flex-direction:column;gap:9px}}

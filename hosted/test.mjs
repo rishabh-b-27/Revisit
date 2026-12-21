@@ -33,3 +33,12 @@ assert.equal((await request('test',{...data,revision:2,deals:[{...deal,debt:999}
 globalThis.fetch=async()=>Response.error()
 assert.equal((await worker.fetch(new Request(origin+'/api/sofr'))).status,503)
 console.log('Model parity, storage, isolation, stale revisions, validation and feed failure passed')
+
+const archive = new Function(read('assets/archive.js')+'\nreturn archive')()
+const fixtures = new Function('archive','document',read('assets/notes.js'))
+let notes
+fixtures({mount:(_,rows)=>{notes=rows}}, {getElementById:()=>null})
+assert.equal(archive.retrieve('Which deal needed a leadership handover?',notes)[0].name,'Project Vertex')
+assert.deepEqual(archive.retrieve('Project UnknownCo hurdle',notes),[])
+assert.deepEqual(archive.retrieve('Who needed a leadership handover?',[]),[])
+console.log('Archive citations, unknown names and empty archive passed')

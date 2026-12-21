@@ -62,6 +62,10 @@ def _model(sentences: list[str]) -> tuple[str, int, int] | None:
         ).stdout.strip()
     except (OSError, subprocess.SubprocessError, UnicodeError):
         return None
+    return parse_choice(response, len(sentences))
+
+
+def parse_choice(response: str, count: int) -> tuple[str, int, int] | None:
     match = re.fullmatch(
         r"([A-Za-z ]+?)\s*\|\s*([0-9]{1,4})\s*\|\s*([0-9]{1,4})", response
     )
@@ -69,7 +73,7 @@ def _model(sentences: list[str]) -> tuple[str, int, int] | None:
         return None
     label, reason, condition = match.groups()
     label = "Return hurdle" if label == "Return" else label
-    if label not in QUESTIONS or max(int(reason), int(condition)) > len(sentences):
+    if label not in QUESTIONS or max(int(reason), int(condition)) > count:
         return None
     if label != "Unknown" and not int(reason):
         return None

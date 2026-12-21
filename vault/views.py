@@ -355,6 +355,7 @@ urlpatterns = [
     ],
     path("", asset("index.html", "text/html")),
     path("style.css", asset("style.css", "text/css")),
+    path("archive.js", asset("hosted/assets/archive.js", "text/javascript")),
     path("app.js", asset("app.js", "text/javascript")),
     path("account.js", asset("account.js", "text/javascript")),
     path("api/<str:op>", api),

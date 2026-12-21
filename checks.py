@@ -66,6 +66,10 @@ def check(out: Path | None = None) -> None:
             page.get_by_label(k, exact=True).fill(v)
         button("Create account").click()
         button("I’ve saved it").click()
+        page.get_by_label("Ask the archive").fill("Who needed a leadership handover?")
+        button("Search notes").click()
+        expect(page.locator("#archive p")).to_contain_text("Project Vertex")
+        expect(page.locator("#archive summary").first).to_contain_text("sentence 1")
         page.get_by_role("tab", name="Sensitivity").click()
         assert page.locator(".heat td").count() == 50
         with page.expect_download() as dl:

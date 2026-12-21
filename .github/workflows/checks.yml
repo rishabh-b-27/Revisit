@@ -26,3 +26,49 @@ jobs:
       - run: python checks.py
       - name: Publish passing check badge in the run summary
         run: echo '![Checks passed](https://img.shields.io/badge/Revisit-checks%20passed-087858)' >> "$GITHUB_STEP_SUMMARY"
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: python -m pip install -r lab/requirements.txt
+      - run: python -m unittest lab.checks
+      - name: Check hosted build
+        working-directory: hosted
+        run: node build.mjs && node scripts/validate-artifact.mjs && node test.mjs
+      - name: Read a failed container's logs through the MCP tool
+        run: |
+          docker build -t revisit-ci .
+          docker run -d --name revisit revisit-ci
+          test "$(docker wait revisit)" = "1"
+          python -c 'from lab.diagnostics import container_logs; result=container_logs(); assert "exit=1" in result["state"] and "Generate a Railway domain" in result["untrusted_log"], result'
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/cache@v4
+        with:
+          path: lab/*.gguf
+          key: qwen-${{ hashFiles('lab/model.json') }}
+      - run: python -m pip install --only-binary=:all: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu llama-cpp-python==0.3.38
+      - run: python -m lab.local
+      - run: python -m lab.score
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: model-scores
+          path: scores.json
+          if-no-files-found: warn

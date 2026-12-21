@@ -6,9 +6,15 @@ A sponsor walked away because debt was too expensive. Months later, who checks w
 
 [Open Project Meridian without signing in](https://revisit-deal-radar.comfymochi4.chatgpt.site/) · [Download the formula workbook](demo/Meridian-2.xlsx) · [Extraction results](evaluation/README.md)
 
-![Local checks passing](https://img.shields.io/badge/local%20checks-passing-087858)
+[![Revisit checks](https://github.com/rishabh-b-27/Revisit/actions/workflows/checks.yml/badge.svg)](https://github.com/rishabh-b-27/Revisit/actions/workflows/checks.yml)
 
 **Prototype for fictional data only.** The public site includes a fixed case with three scenarios and [personal watchlists](https://revisit-deal-radar.comfymochi4.chatgpt.site/workspace) with SOFR monitoring. See [hosted](hosted/README.md) for the Sites implementation. The standalone Django app below has its own accounts and separate data. Keep confidential information out of both.
+
+## Ask the archive
+
+Try **Which deal needed a leadership handover?** The search can find a note that says “succession plan” and show the sentence behind the answer. Open a citation to read the whole note. The browser uses direct quotes. The local assistant adds a small language model to select evidence.
+
+[How the search works, how to run the MCP tools and what CI measures](lab/README.md)
 
 ## What would you tell the deal team?
 
@@ -117,4 +123,4 @@ Use Python 3.13 and Node 22. Install Chrome on macOS. On Linux use Playwright Ch
     python build_demo.py
     python checks.py
 
-The local badge records this build's checks. [GitHub Actions](.github/workflows/checks.yml) runs the same suites on pushes and pull requests and adds a badge to successful job summaries. Remote CI status is unverified. Playwright uses a temporary database and tests account creation, edits, scenario labels, small screens and Excel downloads.
+[GitHub Actions](.github/workflows/checks.yml) runs these checks plus the hosted build, MCP protocol tests, Docker log check and model evaluation. Each run records model scores as an artifact. Playwright uses an isolated database.

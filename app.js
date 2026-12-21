@@ -47,6 +47,10 @@ function mark(d) {
 
 function render() {
   displayMarket();
+  if ($('archive') && (!$('archive').firstChild || $('archive').dataset.version !== spaceName()+':'+revision)) {
+    archive.mount($('archive'),db.rows)
+    $('archive').dataset.version=spaceName()+':'+revision
+  }
   $('avatar').textContent = user.slice(0, 2).toUpperCase()
 
   $('nav').innerHTML = ['Deal radar', 'Watchlist'].map((x, i) => `<button class="${watch===!!i?'active':''}" data-act="nav" data-id="${i}">${icon(i?'star':'radar')}${x}</button>`).join('')

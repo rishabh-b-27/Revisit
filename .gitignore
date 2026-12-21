@@ -11,3 +11,8 @@ extract
 hosted/dist/
 .ruff_cache/
 .DS_Store
+
+*.gguf
+*.part
+scores.json
+.lab/

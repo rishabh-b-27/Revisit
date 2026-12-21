@@ -15,3 +15,6 @@
 !*.js
 !demo/
 !demo/*
+!hosted/
+!hosted/assets/
+!hosted/assets/archive.js

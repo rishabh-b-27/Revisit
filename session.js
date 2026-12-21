@@ -15,6 +15,7 @@ function lock() {
   sel = null
   $('modal').close();
   $('modal').replaceChildren()
+  $('archive')?.replaceChildren()
   for (const id of ['list', 'stats', 'detail', 'controls', 'mode', 'login']) $(id).replaceChildren()
   document.body.classList.remove('signed')
   authForm('login')
